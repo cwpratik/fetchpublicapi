@@ -22,7 +22,7 @@
           );
           const data = await res.json();
 
-          console.log(data); // for debugging
+          console.log(data);
 
           if (data.Response === "False") {
             document.getElementById("result").innerHTML = "Movie not found";
